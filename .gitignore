@@ -1,0 +1,13 @@
+# Mengabaikan file rahasia
+.env
+
+# Mengabaikan virtual environment Python
+venv/
+env/
+
+# Mengabaikan file sistem dan cache Python
+__pycache__/
+*.pyc
+
+# Mengabaikan file database
+restoran.db
